@@ -297,7 +297,7 @@ gtag('config', 'G-1RFW6E1GQT');
         <a href="music.html">Music</a>
         <a href="videos.html">Videos</a>
         <a href="about.html">About</a>
-        <a href="index.html#press">Press</a>
+        <a href="press.html">Press</a>
         <a href="booking.html">Booking</a>
       </nav>
   </div>
@@ -325,8 +325,8 @@ gtag('config', 'G-1RFW6E1GQT');
             <input type="email" id="bk-email" name="Email Address" required>
           </div>
           <div class="bk-field">
-            <label for="bk-phone">Phone Number</label>
-            <input type="tel" id="bk-phone" name="Phone Number">
+            <label for="bk-phone">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="bk-phone" name="Phone Number" required>
           </div>
           <div class="bk-field">
             <span class="bk-flabel">Booking Type <span class="req">*</span></span>
@@ -339,24 +339,24 @@ gtag('config', 'G-1RFW6E1GQT');
             </div>
           </div>
           <div class="bk-field">
-            <label for="bk-date">Event Date</label>
-            <input type="date" id="bk-date" name="Event Date">
+            <label for="bk-date">Event Date <span class="req">*</span></label>
+            <input type="date" id="bk-date" name="Event Date" required>
           </div>
           <div class="bk-field">
-            <label for="bk-loc">Event Location (City, State)</label>
-            <input type="text" id="bk-loc" name="Event Location">
+            <label for="bk-loc">Event Location (City, State) <span class="req">*</span></label>
+            <input type="text" id="bk-loc" name="Event Location" required>
           </div>
           <div class="bk-field">
-            <label for="bk-venue">Venue</label>
-            <input type="text" id="bk-venue" name="Venue">
+            <label for="bk-venue">Venue <span class="req">*</span></label>
+            <input type="text" id="bk-venue" name="Venue" required>
           </div>
           <div class="bk-field">
-            <label for="bk-budget">Budget</label>
-            <input type="text" id="bk-budget" name="Budget">
+            <label for="bk-budget">Budget <span class="req">*</span></label>
+            <input type="text" id="bk-budget" name="Budget" required>
           </div>
           <div class="bk-field">
-            <label for="bk-details">Event Details</label>
-            <textarea id="bk-details" name="Event Details"></textarea>
+            <label for="bk-details">Event Details <span class="req">*</span></label>
+            <textarea id="bk-details" name="Event Details" required></textarea>
           </div>
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <button class="btn btn-red" type="submit" id="bk-submit">Send Booking Inquiry</button>

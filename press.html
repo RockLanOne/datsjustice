@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Press features on DatsJustice: the RockLan One Magazine cover story, Luxury. Sex. Drugs. And The Art of Fearless Reinvention." />
+<link rel="icon" href="data:," />
+<title>Press | DatsJustice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: dark;
+    --bg:#080507; --bg2:#100a0c; --panel:#150d10; --panel2:#1b1114;
+    --ink:#f5f0ea; --muted:#c9bcb4; --faint:#9a8b84;
+    --red:#d21f3c; --red-deep:#7a1224; --burgundy:#4a0e1a;
+    --gold:#c9a24b; --gold-soft:#e3c98a;
+    --line:rgba(245,240,234,.14); --line-gold:rgba(201,162,75,.45);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.02em;line-height:.95;margin:0}
+  .kicker{font-size:.78rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+  .section{padding:84px 0}
+  .section-head{margin-bottom:38px}
+  .section-head h2{font-size:clamp(2.6rem,6vw,4.2rem)}
+  .section-head p.lede{color:var(--muted);max-width:44rem;margin:14px 0 0;font-size:1.05rem}
+  .rule{height:1px;background:linear-gradient(90deg,var(--red),var(--line-gold),transparent);border:0;margin:0}
+
+  /* Header */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(8,5,7,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:18px;max-width:var(--max);margin:0 auto;padding:10px 20px}
+  .brand{font-family:"Bebas Neue",sans-serif;font-size:1.55rem;letter-spacing:.08em;text-decoration:none;white-space:nowrap}
+  .brand span{color:var(--red)}
+  nav.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+  nav.links a{text-decoration:none;font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:10px 11px;min-height:36px;display:inline-flex;align-items:center}
+  nav.links a:hover{color:var(--gold-soft)}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:#000}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;max-width:var(--max);margin:0 auto;min-height:calc(100svh - 57px)}
+  .hero-copy{padding:64px 20px 56px 20px;display:flex;flex-direction:column;justify-content:center}
+  .hero-copy .over{font-size:.8rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+  .hero h1{font-size:clamp(2.4rem,7.5vw,6rem);line-height:.95;white-space:nowrap}
+  .hero h1 .thin{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+  .hero .lsd-line{font-family:"Bebas Neue",sans-serif;font-size:clamp(1.5rem,3.4vw,2.3rem);letter-spacing:.06em;color:var(--gold-soft);margin:18px 0 4px}
+  .hero .soon{color:var(--muted);font-size:1.05rem;margin:0 0 26px}
+  .hero-photo{position:relative;min-height:420px;background:#000}
+  .hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#000}
+  .hero-photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.35),transparent 30%)}
+  .btnrow{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;text-decoration:none;font-weight:700;font-size:.92rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid transparent;cursor:pointer}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{background:#b51630}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-gold)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft)}
+  .advisory{display:inline-flex;flex-direction:column;align-items:center;border:2px solid var(--ink);padding:3px 10px 4px;margin-top:26px;width:max-content;line-height:1.15;text-align:center}
+  .advisory b{font-size:.72rem;letter-spacing:.22em}
+  .advisory span{font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+  .stream-row{margin-top:30px;border-top:1px solid var(--line);padding-top:18px}
+  .stream-row p{margin:0 0 8px;font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;color:var(--faint);font-weight:700}
+  .stream-row ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:0}
+  .stream-row a{font-weight:600;text-decoration:none;border-bottom:1px solid var(--red);padding:6px 0;min-height:36px;display:inline-flex;align-items:center}
+  .stream-row a:hover{color:var(--gold-soft);border-color:var(--gold)}
+
+  /* LSD world */
+  .lsd-world{background:linear-gradient(180deg,var(--bg) 0%,var(--burgundy) 160%)}
+  .big-quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(1.45rem,3.2vw,2.05rem);line-height:1.4;color:var(--ink);border-left:3px solid var(--red);padding:6px 0 6px 26px;margin:36px 0 8px;max-width:56rem}
+  .big-quote + .attrib{color:var(--gold);font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin:0 0 10px 29px}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+  .pillar{background:var(--panel);border:1px solid var(--line);padding:30px 26px 26px}
+  .pillar h3{font-size:2.4rem}
+  .pillar .num{font-family:"Bebas Neue",sans-serif;color:var(--red);font-size:1rem;letter-spacing:.3em}
+  .pillar p{color:var(--muted);margin:10px 0 0}
+  .pillar.lux{border-top:4px solid var(--gold)} .pillar.sex{border-top:4px solid var(--red)} .pillar.drg{border-top:4px solid #8d8d96}
+  .feature-blocks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+  .fblock{background:var(--panel2);border:1px solid var(--line);display:grid;grid-template-columns:170px 1fr}
+  .fblock img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+  .fblock .txt{padding:24px 24px 20px}
+  .fblock h3{font-size:1.9rem;margin-bottom:6px}
+  .fblock p{color:var(--muted);margin:0 0 14px;font-size:.97rem}
+  .listen-link{font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft);text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:2px}
+  .listen-link:hover{color:#fff}
+
+  /* Quiz */
+  .quiz{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .quiz-box{background:var(--panel);border:1px solid var(--line-gold);padding:34px 30px;max-width:820px}
+  .quiz-q{margin-bottom:28px}
+  .quiz-q h3{font-family:"Archivo",sans-serif;font-size:1.12rem;font-weight:700;letter-spacing:0;line-height:1.4}
+  .quiz-q h3 .qn{color:var(--red);font-family:"Bebas Neue",sans-serif;margin-right:8px;font-size:1.2rem}
+  .opts{display:grid;gap:8px;margin-top:12px}
+  .opt{display:flex;align-items:center;gap:12px;background:var(--bg2);border:1px solid var(--line);padding:12px 16px;cursor:pointer;min-height:48px;font-size:.98rem}
+  .opt:hover{border-color:var(--gold)}
+  .opt input{accent-color:var(--red);width:18px;height:18px;flex:none}
+  .opt.sel{border-color:var(--gold);background:#221418}
+  .quiz-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .quiz-msg{color:var(--red);font-weight:600;margin:0}
+  .quiz-result{display:none;margin-top:30px;border-top:1px solid var(--line);padding-top:28px}
+  .quiz-result.show{display:block}
+  .quiz-result .res-grid{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center}
+  .quiz-result img{width:150px;height:150px;object-fit:cover}
+  .quiz-result h3{font-size:2.6rem;color:var(--gold-soft)}
+  .quiz-result p{color:var(--muted);margin:6px 0 12px}
+
+  /* Music */
+  .ep-feature{display:grid;grid-template-columns:340px 1fr;gap:34px;background:var(--panel);border:1px solid var(--line-gold);padding:30px;align-items:center}
+  .ep-feature img{width:100%;aspect-ratio:1;object-fit:cover}
+  .ep-feature h3{font-size:clamp(2.2rem,4.5vw,3.2rem)}
+  .meta-line{color:var(--gold);font-weight:700;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;margin:6px 0 14px}
+  .ep-feature p{color:var(--muted);margin:0 0 10px}
+  .tracklist{list-style:none;margin:14px 0 20px;padding:0;counter-reset:t}
+  .tracklist li{counter-increment:t;padding:9px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline}
+  .tracklist li::before{content:counter(t,decimal-leading-zero);font-family:"Bebas Neue",sans-serif;color:var(--red);font-size:1.05rem}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 18px;margin-top:34px}
+  .card img{width:100%;aspect-ratio:1;object-fit:cover;background:#000}
+  .card h3{font-family:"Archivo",sans-serif;font-size:1.02rem;font-weight:700;letter-spacing:0;line-height:1.3;margin:12px 0 2px}
+  .card .cm{color:var(--faint);font-size:.86rem;margin:0 0 8px}
+  .card a.cl{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft);text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:2px}
+  .card a.cl:hover{color:#fff}
+  .earlier{margin-top:44px;border:1px solid var(--line);padding:26px 28px;background:var(--panel)}
+  .earlier h3{font-size:1.7rem;margin-bottom:8px}
+  .earlier ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px 28px}
+  .earlier li{padding:8px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+  .earlier li b{color:var(--ink)}
+
+  /* Videos */
+  .videos{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .lead-video{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line-gold);background:#000;margin-bottom:30px}
+  .lead-video .thumb{position:relative}
+  .lead-video .thumb img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;max-height:460px}
+  .play-badge{position:absolute;left:18px;bottom:18px;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+  .lead-video .txt{padding:36px 34px;display:flex;flex-direction:column;justify-content:center}
+  .lead-video h3{font-size:clamp(2.2rem,4.5vw,3.4rem)}
+  .lead-video p{color:var(--muted)}
+  .vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 18px}
+  @media(max-width:640px){.vgrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+  .vcard a{display:block;text-decoration:none}
+  .vcard img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+  .vcard h3{font-family:"Archivo",sans-serif;font-size:1rem;font-weight:700;letter-spacing:0;margin:10px 0 2px}
+  .vcard .vm{color:var(--faint);font-size:.85rem;margin:0}
+  .vcard a:hover h3{color:var(--gold-soft)}
+
+  
+  .thumb.embed{cursor:pointer}
+  .thumb iframe{width:100%;aspect-ratio:16/9;display:block;border:0}
+  .vcard .vembed{position:relative;cursor:pointer}
+  .vcard .vembed iframe{width:100%;aspect-ratio:16/9;display:block;border:0}
+  .play-badge.small{left:10px;bottom:10px;padding:7px 12px}
+
+  
+
+  
+
+  /* Shows */
+  .shows-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .show-card{border:1px solid var(--line);background:var(--panel);padding:30px 28px}
+  .show-card .date{font-family:"Bebas Neue",sans-serif;font-size:2rem;color:var(--red);line-height:1}
+  .show-card h3{font-size:1.8rem;margin:8px 0 6px}
+  .show-card p{color:var(--muted);margin:0 0 6px}
+  .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line-gold);padding:5px 10px;margin-bottom:14px}
+
+  /* About */
+  .about{background:linear-gradient(180deg,var(--bg),#170b10)}
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}
+  .about-grid figure{margin:0}
+  .about-grid figure img{width:100%}
+  .about-grid figcaption{color:var(--faint);font-size:.85rem;margin-top:10px}
+  .about-copy p{color:var(--muted);margin:0 0 16px;font-size:1.03rem}
+  .about-copy p b,.about-copy p strong{color:var(--ink)}
+  .about-copy .pull{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.6rem;line-height:1.35;color:var(--ink);margin:24px 0;padding-left:22px;border-left:3px solid var(--gold)}
+  .about-second{margin-top:30px}
+  .about-second img{width:100%;max-height:560px;object-fit:cover;object-position:top center}
+
+  /* Press */
+  .press{background:var(--bg2);border-top:1px solid var(--line)}
+  .mag-feature{display:grid;grid-template-columns:300px 1fr;gap:34px;align-items:start;margin-bottom:44px}
+  .mag-feature img{width:100%;border:1px solid var(--line)}
+  .mag-feature h3{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:10px}
+  .mag-feature blockquote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.45rem;line-height:1.4;margin:22px 0;padding-left:22px;border-left:3px solid var(--red);color:var(--ink)}
+  details.press-doc{border:1px solid var(--line);background:var(--panel);margin-bottom:16px}
+  details.press-doc summary{cursor:pointer;padding:20px 26px;font-family:"Bebas Neue",sans-serif;font-size:1.6rem;letter-spacing:.04em;display:flex;justify-content:space-between;align-items:center;gap:14px;list-style:none;min-height:56px}
+  details.press-doc summary::-webkit-details-marker{display:none}
+  details.press-doc summary .plus{color:var(--red);font-size:1.4rem;font-family:"Archivo",sans-serif}
+  details.press-doc .doc-body{padding:6px 26px 30px;border-top:1px solid var(--line)}
+  .doc-body p{color:var(--muted);margin:0 0 14px;max-width:52rem}
+  .doc-body p.q{color:var(--ink);font-weight:700;margin-top:22px}
+  .doc-body h4{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:1.5rem;letter-spacing:.03em;color:var(--gold-soft);margin:26px 0 8px}
+  .doc-body .doc-title{font-family:"Bebas Neue",sans-serif;font-size:2rem;color:var(--ink);letter-spacing:.03em;margin:14px 0 4px;line-height:1.05}
+  .doc-body .doc-sub{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;font-weight:700;margin-bottom:18px}
+
+  /* Store */
+  .store-grid{display:grid;grid-template-columns:340px 1fr;gap:38px;align-items:center}
+  .store-grid .skull{background:#000;border:1px solid var(--line);padding:18px}
+  .store-grid .skull img{width:100%}
+  .store-copy p{color:var(--muted);margin:0 0 16px;max-width:44rem}
+  .store-copy .pull{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.5rem;line-height:1.4;color:var(--ink);margin:20px 0 26px}
+
+  /* Booking + footer */
+  .booking{background:linear-gradient(180deg,var(--bg),var(--burgundy) 220%);text-align:left}
+  .booking h2{font-size:clamp(2.6rem,6vw,4.2rem)}
+  .booking p{color:var(--muted);max-width:42rem}
+  .booking .mail{font-size:clamp(1.2rem,3.4vw,1.8rem);font-weight:700;color:var(--gold-soft);text-decoration:none;border-bottom:2px solid var(--red);word-break:break-all}
+  footer.site{border-top:1px solid var(--line);padding:44px 0 54px;background:#050304}
+  .foot-grid{display:flex;gap:34px;align-items:center;flex-wrap:wrap}
+  .foot-logos{display:flex;gap:18px;align-items:center}
+  .logo-tile{background:#f5f0ea;padding:10px;display:inline-flex}
+  .logo-tile img{height:74px;width:auto}
+  .foot-badge{height:92px;width:auto}
+  .foot-lines{color:var(--muted);font-size:.95rem}
+  .foot-lines p{margin:0 0 4px}
+  .foot-lines .fname{font-family:"Bebas Neue",sans-serif;font-size:1.5rem;color:var(--ink);letter-spacing:.06em}
+  .socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+  .socials a{display:inline-block;padding:9px 16px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;letter-spacing:.02em}
+  .socials a:hover{border-color:var(--gold-soft);color:var(--gold-soft)}
+  .foot-lines .socials{margin-top:14px}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;min-height:0}
+    .hero-photo{min-height:0;height:52svh;order:-1}
+    .hero-copy{padding:38px 20px 44px}
+    .pillars,.feature-blocks,.shows-grid{grid-template-columns:1fr}
+    .fblock{grid-template-columns:130px 1fr}
+    .ep-feature{grid-template-columns:1fr;padding:22px}
+    .ep-feature img{max-width:320px}
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .lead-video{grid-template-columns:1fr}
+    .lead-video .thumb img{aspect-ratio:16/10;max-height:none}
+    .about-grid,.mag-feature,.store-grid{grid-template-columns:1fr}
+    .mag-feature img{max-width:300px}
+    .section{padding:60px 0}
+    .nav{flex-wrap:wrap;gap:6px 12px;padding:10px 16px}
+    nav.links{margin-left:0;width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+    nav.links a{justify-content:center;padding:8px 4px;font-size:.76rem;min-height:38px}
+    .quiz-result .res-grid{grid-template-columns:1fr}
+    .quiz-result img{width:170px;height:170px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="canonical" href="https://datsjustice.com/press.html" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="DatsJustice" />
+<meta property="og:title" content="Press | DatsJustice" />
+<meta property="og:description" content="Press features on DatsJustice: the RockLan One Magazine cover story, Luxury. Sex. Drugs. And The Art of Fearless Reinvention." />
+<meta property="og:url" content="https://datsjustice.com/press.html" />
+<meta property="og:image" content="https://datsjustice.com/datsjustice-og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Press | DatsJustice" />
+<meta name="twitter:description" content="Press features on DatsJustice: the RockLan One Magazine cover story, Luxury. Sex. Drugs. And The Art of Fearless Reinvention." />
+<meta name="twitter:image" content="https://datsjustice.com/datsjustice-og-image.jpg" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicGroup", "name": "DatsJustice", "url": "https://datsjustice.com/", "image": "https://datsjustice.com/datsjustice-og-image.jpg", "genre": ["Hip-Hop", "R&B"], "sameAs": ["https://www.instagram.com/DatsJustice", "https://www.facebook.com/DatsJustice", "https://music.apple.com/us/artist/datsjustice/1455740903"]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1RFW6E1GQT"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-1RFW6E1GQT');
+</script>
+</head>
+<body>
+
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a class="brand" href="#top">DATS<span>JUSTICE</span></a>
+    <nav class="links" aria-label="Site sections">
+        <a href="index.html#lsd">L.S.D.</a>
+        <a href="music.html">Music</a>
+        <a href="videos.html">Videos</a>
+        <a href="about.html">About</a>
+        <a href="press.html">Press</a>
+        <a href="booking.html">Booking</a>
+      </nav>
+  </div>
+</header>
+<main>
+<section class="section press" id="press">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Features &amp; Interviews</p>
+        <h2>Press</h2>
+        <p class="lede">The cover story and the conversations around it.</p>
+      </div>
+
+      <article class="mag-feature">
+        <img src="img/datsjustice-magazine-cover.jpg" alt="RockLan One Magazine, Volume 3, Issue 6, with DatsJustice on the cover and the headline Luxury, Sex, and Drugs" />
+        <div>
+          <p class="meta-line">RockLan One Magazine &middot; Volume 3, Issue 6 &middot; Cover Story</p>
+          <h3>Luxury. Sex. Drugs. And The Art of Fearless Reinvention</h3>
+          <p style="color:var(--muted);margin:0">From Flushing, Queens to Virginia to Atlanta, DatsJustice has turned every chapter of his life into fuel for a fearless, genre bending artistic evolution. The full feature follows The LSD Project, the lead single &ldquo;Toxic,&rdquo; and the brand being built around the music. Photography by Azu Studios.</p>
+          <blockquote>&ldquo;Atlanta gave me space to experiment. You can be weird here. You can be real. You can build something from nothing, and the city will feel you when it is honest.&rdquo;</blockquote>
+          <blockquote>&ldquo;I create from feeling. The beat tells me what to say, and I never force it. When I am not feeling it, it will not sound right.&rdquo;</blockquote>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div class="foot-logos">
+      <span class="logo-tile"><img src="img/datsjustice-rsrl-logo.jpg" alt="RSRL Music Group logo" /></span>
+      <img class="foot-badge" src="img/datsjustice-rocklan-one-badge.png" alt="RockLan One logo badge" />
+    </div>
+    <div class="foot-lines">
+      <p class="fname">&copy; 2026 DatsJustice</p>
+      <p>RSRL Music Group and RockLan One Music Group.</p>
+      <p>Management and marketing: RockLan One Marketing Agency.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/datsjustice" target="_blank" rel="noopener">Instagram: @DatsJustice</a>
+        <a href="https://www.facebook.com/datsjustice" target="_blank" rel="noopener">Facebook: @DatsJustice</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
