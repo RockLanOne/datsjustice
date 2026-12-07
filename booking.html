@@ -263,19 +263,19 @@
 #bk-thanks{display:none}
 
 </style>
-<link rel="canonical" href="https://datsjustice.com/booking.html" />
+<link rel="canonical" href="https://www.datsjustice.com/booking" />
 <meta name="robots" content="index, follow" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="DatsJustice" />
 <meta property="og:title" content="Booking | DatsJustice" />
 <meta property="og:description" content="Book DatsJustice for performances, features, interviews, and appearances. Booking and management by RockLan One." />
-<meta property="og:url" content="https://datsjustice.com/booking.html" />
-<meta property="og:image" content="https://datsjustice.com/datsjustice-og-image.jpg" />
+<meta property="og:url" content="https://www.datsjustice.com/booking" />
+<meta property="og:image" content="https://www.datsjustice.com/datsjustice-og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Booking | DatsJustice" />
 <meta name="twitter:description" content="Book DatsJustice for performances, features, interviews, and appearances. Booking and management by RockLan One." />
-<meta name="twitter:image" content="https://datsjustice.com/datsjustice-og-image.jpg" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicGroup", "name": "DatsJustice", "url": "https://datsjustice.com/", "image": "https://datsjustice.com/datsjustice-og-image.jpg", "genre": ["Hip-Hop", "R&B"], "sameAs": ["https://www.instagram.com/DatsJustice", "https://www.facebook.com/DatsJustice", "https://music.apple.com/us/artist/datsjustice/1455740903"]}</script>
+<meta name="twitter:image" content="https://www.datsjustice.com/datsjustice-og-image.jpg" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicGroup", "name": "DatsJustice", "url": "https://www.datsjustice.com/", "image": "https://www.datsjustice.com/datsjustice-og-image.jpg", "genre": ["Hip-Hop", "R&B"], "sameAs": ["https://www.instagram.com/DatsJustice", "https://www.facebook.com/DatsJustice", "https://music.apple.com/us/artist/datsjustice/1455740903"]}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1RFW6E1GQT"></script>
 <script>
@@ -293,12 +293,12 @@ gtag('config', 'G-1RFW6E1GQT');
   <div class="nav">
     <a class="brand" href="#top">DATS<span>JUSTICE</span></a>
     <nav class="links" aria-label="Site sections">
-        <a href="index.html#lsd">L.S.D.</a>
-        <a href="music.html">Music</a>
-        <a href="videos.html">Videos</a>
-        <a href="about.html">About</a>
-        <a href="press.html">Press</a>
-        <a href="booking.html">Booking</a>
+        <a href="/#lsd">L.S.D.</a>
+        <a href="music">Music</a>
+        <a href="videos">Videos</a>
+        <a href="about">About</a>
+        <a href="press">Press</a>
+        <a href="booking">Booking</a>
       </nav>
   </div>
 </header>
@@ -397,12 +397,29 @@ document.getElementById('booking-form').addEventListener('submit', function (e) 
   new FormData(form).forEach(function (v, k) { data[k] = v; });
   data._subject = 'DatsJustice Booking Inquiry';
   data._template = 'table';
-  fetch('https://formsubmit.co/ajax/4f7504b691d62027ee70b66e1d933682', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-    body: JSON.stringify(data)
-  }).then(function (r) {
-    if (!r.ok) throw new Error('send failed');
+  function sendForm() {
+    var fd = new FormData();
+    Object.keys(data).forEach(function (k) { fd.append(k, data[k]); });
+    return fetch('https://rocklan-forms.rocklanone.workers.dev/', {
+      method: 'POST',
+      body: fd,
+      headers: { 'Accept': 'application/json' }
+    }).then(function (r) {
+      if (!r.ok) { throw new Error('send failed'); }
+      return r.json();
+    }).then(function (j) {
+      if (String(j.success) !== 'true') { throw new Error('send failed'); }
+    }).catch(function () {
+      return fetch('https://formsubmit.co/ajax/4f7504b691d62027ee70b66e1d933682', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data)
+      }).then(function (r) {
+        if (!r.ok) { throw new Error('send failed'); }
+      });
+    });
+  }
+  sendForm().then(function () {
     form.style.display = 'none';
     document.getElementById('bk-thanks').style.display = 'block';
     window.scrollTo({ top: 0, behavior: 'smooth' });

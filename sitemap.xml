@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://datsjustice.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://datsjustice.com/music.html</loc><priority>0.9</priority></url>
-  <url><loc>https://datsjustice.com/videos.html</loc><priority>0.9</priority></url>
-  <url><loc>https://datsjustice.com/about.html</loc><priority>0.8</priority></url>
-  <url><loc>https://datsjustice.com/booking.html</loc><priority>0.8</priority></url>
-  <url><loc>https://datsjustice.com/press.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.datsjustice.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.datsjustice.com/music</loc><priority>0.9</priority></url>
+  <url><loc>https://www.datsjustice.com/videos</loc><priority>0.9</priority></url>
+  <url><loc>https://www.datsjustice.com/about</loc><priority>0.8</priority></url>
+  <url><loc>https://www.datsjustice.com/booking</loc><priority>0.8</priority></url>
+  <url><loc>https://www.datsjustice.com/press</loc><priority>0.8</priority></url>
 </urlset>
