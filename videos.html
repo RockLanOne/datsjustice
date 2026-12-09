@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="The DatsJustice video library: Dead Or Alive, Top Dawg, Yea Yea, Faded All Day, Anyhow, Catch A Vibe, Opps, Wraith Talk, Camera Shy, Energy Killa, and Intro." />
+<meta name="description" content="The DatsJustice video library on Vimeo: Dead Or Alive, Top Dawg, Faded All Day, Anyhow, and Opps." />
 <link rel="icon" href="data:," />
 <title>Videos | DatsJustice</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -251,12 +251,12 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="DatsJustice" />
 <meta property="og:title" content="Videos | DatsJustice" />
-<meta property="og:description" content="The DatsJustice video library: Dead Or Alive, Top Dawg, Yea Yea, Faded All Day, Anyhow, Catch A Vibe, Opps, Wraith Talk, Camera Shy, Energy Killa, and Intro." />
+<meta property="og:description" content="The DatsJustice video library on Vimeo: Dead Or Alive, Top Dawg, Faded All Day, Anyhow, and Opps." />
 <meta property="og:url" content="https://www.datsjustice.com/videos" />
 <meta property="og:image" content="https://www.datsjustice.com/datsjustice-og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Videos | DatsJustice" />
-<meta name="twitter:description" content="The DatsJustice video library: Dead Or Alive, Top Dawg, Yea Yea, Faded All Day, Anyhow, Catch A Vibe, Opps, Wraith Talk, Camera Shy, Energy Killa, and Intro." />
+<meta name="twitter:description" content="The DatsJustice video library on Vimeo: Dead Or Alive, Top Dawg, Faded All Day, Anyhow, and Opps." />
 <meta name="twitter:image" content="https://www.datsjustice.com/datsjustice-og-image.jpg" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicGroup", "name": "DatsJustice", "url": "https://www.datsjustice.com/", "image": "https://www.datsjustice.com/datsjustice-og-image.jpg", "genre": ["Hip-Hop", "R&B"], "sameAs": ["https://www.instagram.com/DatsJustice", "https://www.facebook.com/DatsJustice", "https://music.apple.com/us/artist/datsjustice/1455740903"]}</script>
 <!-- Google tag (gtag.js) -->
@@ -294,7 +294,7 @@ gtag('config', 'G-1RFW6E1GQT');
       </div>
 
       <article class="lead-video">
-        <div class="thumb embed" data-embed="https://www.youtube.com/embed/fuB4QHoCbkQ" role="button" tabindex="0" aria-label="Play the Dead Or Alive video">
+        <div class="thumb embed" data-embed="https://player.vimeo.com/video/1253773433" role="button" tabindex="0" aria-label="Play the Dead Or Alive video">
           <img src="img/datsjustice-cover-dead-or-alive.jpg" alt="Cover art for Dead Or Alive by DatsJustice" />
           <span class="play-badge">Play Video</span>
         </div>
@@ -345,24 +345,17 @@ var STILL_DATA = {
     "yea-yea":"img/datsjustice-still-yea-yea.jpg"
   };
   var videos = [
-    {t:"Top Dawg", img:"top-dawg", url:"https://music.apple.com/us/music-video/top-dawg/1762060290"},
-    {t:"Yea Yea", img:"yea-yea", url:"https://music.apple.com/us/music-video/yea-yea/1760419594"},
-    {t:"Faded All Day", img:"faded-all-day", url:"https://music.apple.com/us/music-video/faded-all-day/1729619628"},
-    {t:"Anyhow", img:"anyhow", url:"https://music.apple.com/us/music-video/anyhow/1635420459"},
-    {t:"Catch A Vibe", img:"catch-a-vibe", url:"https://music.apple.com/us/music-video/catch-a-vibe/1635202452"},
-    {t:"Opps", img:"opps", url:"https://music.apple.com/us/music-video/opps/1635386793"},
-    {t:"Wraith Talk", img:"wraith-talk", url:"https://music.apple.com/us/music-video/wraith-talk/1635416295"},
-    {t:"Camera Shy", img:"camera-shy", url:"https://music.apple.com/us/music-video/camera-shy/1635203093"},
-    {t:"Energy Killa", img:"energy-killa", url:"https://music.apple.com/us/music-video/energy-killa/1635203435"},
-    {t:"Intro", img:"intro", url:"https://music.apple.com/us/music-video/intro/1635360194"},
-    {t:"Faded All Day, Behind The Scenes", img:"faded-all-day", url:"https://www.youtube.com/watch?v=8d3Nmy-GgcQ", note:"Watch on YouTube"}
+    {t:"Top Dawg", img:"top-dawg", embed:"https://player.vimeo.com/video/1253774235"},
+    {t:"Faded All Day", img:"faded-all-day", embed:"https://player.vimeo.com/video/1253774058"},
+    {t:"Anyhow", img:"anyhow", embed:"https://player.vimeo.com/video/1253774285"},
+    {t:"Opps", img:"opps", embed:"https://player.vimeo.com/video/1253782622"}
   ];
   var vg = document.getElementById("videoGrid");
   videos.forEach(function(v){
     var a = document.createElement("article"); a.className = "vcard";
-    var ytm = v.url.match(/youtube\.com\/watch\?v=([\w-]+)/);
-    if (ytm) {
-      a.innerHTML = '<div class="vembed embed" data-embed="https://www.youtube.com/embed/' + ytm[1] + '" role="button" tabindex="0" aria-label="Play the ' + v.t + ' video">' +
+    var ytm = v.url ? v.url.match(/youtube\.com\/watch\?v=([\w-]+)/) : null;
+    if (v.embed) {
+      a.innerHTML = '<div class="vembed embed" data-embed="' + v.embed + '" role="button" tabindex="0" aria-label="Play the ' + v.t + ' video">' +
         '<img src="' + STILL_DATA[v.img] + '" alt="Still from the ' + v.t + ' video by DatsJustice" loading="lazy" />' +
         '<span class="play-badge small">Play</span></div>' +
         "<h3>" + v.t + "</h3>" +
