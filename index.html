@@ -85,7 +85,7 @@
   .pillar.lux{border-top:4px solid var(--gold)} .pillar.sex{border-top:4px solid var(--red)} .pillar.drg{border-top:4px solid #8d8d96}
   .feature-blocks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
   .fblock{background:var(--panel2);border:1px solid var(--line);display:grid;grid-template-columns:170px 1fr}
-  .fblock img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+  .fblock img{width:100%;height:auto;object-fit:cover;aspect-ratio:1;align-self:start}
   .fblock .txt{padding:24px 24px 20px}
   .fblock h3{font-size:1.9rem;margin-bottom:6px}
   .fblock p{color:var(--muted);margin:0 0 14px;font-size:.97rem}
@@ -137,7 +137,9 @@
   .videos{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .lead-video{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line-gold);background:#000;margin-bottom:30px}
   .lead-video .thumb{position:relative}
-  .lead-video .thumb img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;max-height:460px}
+  .lead-video .thumb{overflow:hidden}
+  .lead-video .thumb::before{content:"";position:absolute;inset:0;background:url("img/datsjustice-cover-dead-or-alive.jpg") center/cover no-repeat;filter:blur(26px) brightness(.5);transform:scale(1.2)}
+  .lead-video .thumb img{width:100%;height:100%;object-fit:contain;aspect-ratio:1/1;max-height:460px;position:relative;z-index:1}
   .play-badge{position:absolute;left:18px;bottom:18px;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
   .lead-video .txt{padding:36px 34px;display:flex;flex-direction:column;justify-content:center}
   .lead-video h3{font-size:clamp(2.2rem,4.5vw,3.4rem)}
@@ -145,7 +147,7 @@
   .vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 18px}
   @media(max-width:640px){.vgrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
   .vcard a{display:block;text-decoration:none}
-  .vcard img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+  .vcard img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#000}
   .vcard h3{font-family:"Archivo",sans-serif;font-size:1rem;font-weight:700;letter-spacing:0;margin:10px 0 2px}
   .vcard .vm{color:var(--faint);font-size:.85rem;margin:0}
   .vcard a:hover h3{color:var(--gold-soft)}
@@ -253,11 +255,11 @@
 <meta property="og:title" content="DatsJustice | The LSD Project" />
 <meta property="og:description" content="DatsJustice, official artist site. The LSD Project, Luxury, Sex, and Drugs, coming soon. Full discography, videos, shows, press, and booking through RockLan One." />
 <meta property="og:url" content="https://www.datsjustice.com/" />
-<meta property="og:image" content="https://www.datsjustice.com/datsjustice-og-image.jpg" />
+<meta property="og:image" content="https://www.datsjustice.com/datsjustice-share-1200x630.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="DatsJustice | The LSD Project" />
 <meta name="twitter:description" content="DatsJustice, official artist site. The LSD Project, Luxury, Sex, and Drugs, coming soon. Full discography, videos, shows, press, and booking through RockLan One." />
-<meta name="twitter:image" content="https://www.datsjustice.com/datsjustice-og-image.jpg" />
+<meta name="twitter:image" content="https://www.datsjustice.com/datsjustice-share-1200x630.jpg" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicGroup", "name": "DatsJustice", "url": "https://www.datsjustice.com/", "image": "https://www.datsjustice.com/datsjustice-og-image.jpg", "genre": ["Hip-Hop", "R&B"], "sameAs": ["https://www.instagram.com/DatsJustice", "https://www.facebook.com/DatsJustice", "https://music.apple.com/us/artist/datsjustice/1455740903"]}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1RFW6E1GQT"></script>
